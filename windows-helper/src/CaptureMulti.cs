@@ -148,6 +148,9 @@ namespace MacShare
                 if (e.Amount == 0) e.Since = now;
                 e.Amount += outward;
                 if (e.Amount < ResistancePx || !Dwelt(ResistancePx, e.Since, now)) continue;
+                // Asked once, on the frame that would cross (WindowModeWatcher.cs); every side's push goes,
+                // so none fires by itself when the app is gone.
+                if (WindowModeWatcher.ShouldBlockCrossing()) { pushes.Clear(); return; }
                 double offset = Screens.Offset(p.x, p.y, side);
                 Begin(true, EdgeKeyboard, side); // start capturing at once so no motion leaks, then tell main
                 saved = new Point(p.x, p.y);

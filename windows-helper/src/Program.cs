@@ -310,6 +310,11 @@ namespace MacShare
                         capture.DeadmanMs = (int)Json.Num(c, "deadmanMs", 1500);
                         capture.DoubleTapMs = (int)Json.Num(c, "doubleTapMs", 400);
                         capture.Gestures = Json.Bool(c, "gestures", true);
+                        // A fullscreen app keeps the pointer here, asked only as the edge is about to cross
+                        // (WindowModeWatcher.cs); the list names apps that may still cross.
+                        WindowModeWatcher.AutoLockFullscreen = Json.Bool(c, "autoLockFullscreen", true);
+                        WindowModeWatcher.AutoLockMaximized = Json.Bool(c, "autoLockMaximized", false);
+                        WindowModeWatcher.SetExcludedApps(Json.Strs(c, "autoLockFullscreenExcludedApps"));
                         capture.CrossingModifier = Json.Str(c, "crossingModifier", "");
                         capture.Emergency = new EmergencyShortcut(Json.Str(c, "emergencyKeys", EmergencyShortcut.Fallback));
                         break;
