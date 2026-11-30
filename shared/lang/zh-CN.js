@@ -2364,4 +2364,11 @@
   "Tap Allow in TwinDesk’s notification on the phone, then confirm Android’s VPN request.": "在手机上的 TwinDesk 通知中点按“允许”，然后确认 Android 的 VPN 请求。",
   "It stopped.": "已停止。",
   "Starting on the phone…": "正在手机上启动…",
+  "Games and fullscreen apps": "游戏与全屏应用",
+  "Keep the pointer here in fullscreen games": "全屏游戏时保持指针在本机",
+  "When Windows reports a fullscreen app or presentation state, the pointer stays on this computer. Some borderless games may not be detected by Windows": "当 Windows 检测到全屏应用或演示状态时，指针会留在本机。部分无边框全屏游戏可能无法被 Windows 识别。",
+  "Also when a window is maximized": "窗口最大化时也保持指针在本机",
+  "Off: browsers and File Explorer maximize all day and the pointer still crosses the edge. On: any maximized window keeps it here": "关闭时，浏览器、文件资源管理器等日常最大化的窗口仍可从边缘切换；开启后，任何最大化窗口都会把指针留在本机",
+  "Apps left out of the fullscreen check": "全屏检测排除的应用",
+  "One .exe per line — with or without .exe, a full path works too. These apps are excluded from fullscreen detection. The maximized-window setting still applies.": "每行一个 .exe（可带或不带 .exe，也可填写完整路径）。这些应用不会触发全屏自动锁定；最大化窗口锁定仍独立生效。",
 });
